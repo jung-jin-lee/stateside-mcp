@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.local
+bun.lockb
+
+# local-only dev artifacts
+scratch/
+*.log
+.cachebro/
+
+# Claude Code personal settings (per-user, not shared)
+.claude/settings.local.json

@@ -1,0 +1,36 @@
+{
+  "name": "stateside-mcp",
+  "version": "0.3.2",
+  "private": true,
+  "description": "MCP server for NVIDIA Nemotron-Personas-USA — 1M American personas, callable from Claude Code",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "bun run --filter '*' build",
+    "typecheck": "bun run --filter '*' typecheck",
+    "test": "bun test"
+  },
+  "engines": {
+    "node": ">=20",
+    "bun": ">=1.1"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jung-jin-lee/stateside-mcp"
+  },
+  "keywords": [
+    "mcp",
+    "claude-code",
+    "nemotron",
+    "personas",
+    "korean",
+    "synthetic-data"
+  ],
+  "trustedDependencies": [
+    "onnxruntime-node",
+    "protobufjs"
+  ]
+}

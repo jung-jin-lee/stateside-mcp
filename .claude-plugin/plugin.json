@@ -1,0 +1,12 @@
+{
+  "name": "stateside-mcp",
+  "version": "0.3.0",
+  "description": "Query 1M American synthetic personas (NVIDIA Nemotron-Personas-USA) from Claude Code",
+  "mcp": {
+    "command": "stateside-mcp",
+    "args": ["server"]
+  },
+  "install": {
+    "post": "stateside-mcp init --skip-register"
+  }
+}
